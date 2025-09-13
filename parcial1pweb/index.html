@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noticias</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">MUNDO NOTICIAS</a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Noticias</a></li>
+                    <li class="nav-item"><a class="nav-link" href="admin.html">Admin</a></li>
+                    <li class="nav-item"><a class="nav-link" href="registro.html">Sign Up</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-bs-toggle="dropdown">About</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="mision.html">Misión</a></li>
+                            <li><a class="dropdown-item" href="vision.html">Visión</a></li>
+                            <li><a class="dropdown-item" href="equipot.html">Equipo de trabajo</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            <div>
+            <form class="d-flex ms-3" onsubmit="return false;">
+                <input id="searchInput" class="form-control me-2" type="search" placeholder="Search">
+                <button id="searchBtn" class="btn btn-outline-success" type="button">Search</button>
+        </form>
+    </div>
+    </nav>
+    <div class="container news-section">
+        <div class="row text-center">
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <h5 class="card-title">Nicolás Maduro anuncia jornada de adiestramiento en más de 300 cuarteles en Venezuela en medio de tensión con EE.UU.: lanza operación de 'resistencia'</h5>
+                    <p>El dirigente chavista detalló que la jornada de este sábado consistirá en el "empleo de los sistemas de armas" y "organización para las operaciones".</p>
+                    <div class="img-container">
+                        <img src="/img/Noticia-1.jpg" alt="Noticia 1">
+                    </div>
+                    <a href="https://www.eltiempo.com/mundo/venezuela/nicolas-maduro-anuncia-jornada-de-adiestramiento-en-mas-de-300-cuarteles-en-venezuela-en-medio-de-tension-con-ee-uu-lanza-operacion-de-resistencia-3490286" target="_blank" class="btn btn-outline-primary mt-2">Leer completa</a>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <h5 class="card-title">Quién es Tyler Robinson, el asesino de Charlie Kirk</h5>
+                    <p>Tyler Robinson, de 22 años, es el joven acusado del asesinato de influencer conservador, Charlie Kirk, quien murió asesinado de un tiro en el cuello, mientras daba una charla en el campus de una universidad en Utah.</p>
+                    <div class="img-container">
+                        <img src="/img/Noticia-2.jpg" alt="Noticia 2">
+                    </div>
+                    <a href="https://www.clarin.com/mundo/tyler-robinson-asesino-charlie-kirk_0_K0nAe5bu4g.html#google_vignette" target="_blank" class="btn btn-outline-primary mt-2">Leer completa</a>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <h5 class="card-title">El iPhone 17 ya tiene fecha y precios en Colombia</h5>
+                    <p>Apple presentó oficialmente la nueva generación de su dispositivo insignia, el iPhone 17, junto a los modelos iPhone 17 Pro, iPhone Air y AirPods Pro 3, una línea que llega con innovaciones de diseño, resistencia y potencia.</p>
+                    <div class="img-container">
+                        <img src="/img/Noticia-3.jpg" alt="Noticia 3">
+                    </div>
+                    <a href="https://diariodelhuila.com/el-iphone-17-ya-tiene-fecha-y-precios-en-colombia/" target="_blank" class="btn btn-outline-primary mt-2">Leer completa</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="title-divider">Otras páginas de noticias...</div>
+    <div class="news-links container">
+        <table class="table">
+            <tr>
+                <th>NACIONALES</th>
+                <th>INTERNACIONALES</th>
+            </tr>
+            <tr>
+                <td>
+                    <ul>
+                        <li><a href="https://www.eltiempo.com" target="_blank">El Tiempo</a></li>
+                        <li><a href="https://www.elespectador.com" target="_blank">El Espectador</a></li>
+                        <li><a href="https://www.lanacion.com.co" target="_blank">La Nación</a></li>
+                        <li><a href="https://diariodelhuila.com/" target="_blank">El Diario del Huila</a></li>
+                    </ul>
+                </td>
+                <td>
+                    <ul>
+                        <li><a href="https://www.nytimes.com" target="_blank">The New York Times</a></li>
+                        <li><a href="https://www.latimes.com" target="_blank">Los Angeles Times</a></li>
+                        <li><a href="https://www.lanacion.com.ar" target="_blank">La Nación (Argentina)</a></li>
+                        <li><a href="https://www.clarin.com" target="_blank">El Clarín</a></li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+    </div>
+    <script src="/js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
